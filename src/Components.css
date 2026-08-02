@@ -538,6 +538,67 @@ font-size:13px;
 }
 
 /* ==========================
+        HERO FEATURES
+========================== */
+
+.hero-features{
+
+    display:flex;
+    align-items:flex-start;
+    flex-direction: row;
+    flex-wrap:wrap;
+    width: 200%;
+    gap:32px;
+
+    margin-top:40px;
+}
+
+.feature{
+
+    display:flex;
+    align-items:flex-start;
+
+    gap:12px;
+}
+
+.feature-icon{
+
+    font-size:22px;
+
+    color:#6E3AFF;
+
+    margin-top:4px;
+
+    flex-shrink:0;
+}
+
+.feature-text{
+
+    display:flex;
+    flex-direction:column;
+}
+
+.feature-text h4{
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#222;
+
+    margin-bottom:3px;
+}
+
+.feature-text p{
+
+    font-size:13px;
+
+    color:#777;
+
+    line-height:1.4;
+}
+
+/* ==========================
         RIGHT SIDE
 ========================== */
 
@@ -835,3 +896,99 @@ font-size:13px;
 }
 
 }
+
+@media (max-width:992px){
+
+.hero-features{
+
+gap:24px;
+
+}
+
+.feature-icon{
+
+font-size:20px;
+
+}
+
+.feature-text h4{
+
+font-size:14px;
+
+}
+
+.feature-text p{
+
+font-size:12px;
+
+}
+
+}
+
+/* 768px */
+
+@media (max-width:768px){
+
+.hero-features{
+
+gap:18px;
+
+}
+
+.feature-icon{
+
+font-size:18px;
+
+}
+
+.feature-text h4{
+
+font-size:13px;
+
+}
+
+.feature-text p{
+
+font-size:11px;
+
+}
+
+}
+
+/* 576px */
+
+@media (max-width:576px){
+
+.hero-features{
+
+gap:14px;
+width: 220%;
+
+}
+
+.feature{
+
+width:48%;
+
+}
+
+.feature-icon{
+
+font-size:17px;
+
+}
+
+.feature-text h4{
+
+font-size:12px;
+
+}
+
+.feature-text p{
+
+font-size:10px;
+
+}
+
+}
+
