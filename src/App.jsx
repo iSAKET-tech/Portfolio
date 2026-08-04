@@ -8,6 +8,7 @@ import Pricing from "./components/Pricing";
 import Reviews from "./components/Reviews";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import Portfolio from "./components/Portfolio";
 
 
 
@@ -19,6 +20,7 @@ function App() {
     <Hero/>
     <About/>
     <Services/>
+    <Portfolio/>
     <Pricing/>
     <Reviews/>
     <Contact/>

@@ -2183,3 +2183,556 @@ display: block;
     }
 
 }
+
+/* ==========================================================
+                        PORTFOLIO
+   All selectors are scoped under .portfolio to avoid
+   clashing with same-named classes in other sections
+   (e.g. .primary-btn, .project-card already used elsewhere).
+========================================================== */
+
+.portfolio{
+    width:100%;
+    padding:100px 0;
+    
+}
+
+.portfolio-container{
+
+    max-width:1300px;
+    width:92%;
+    margin:auto;
+}
+
+/* ==========================================================
+                        HEADER
+========================================================== */
+
+.portfolio-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    flex-wrap:wrap;
+    gap:24px;
+
+    margin-bottom:50px;
+}
+
+.portfolio-badge{
+
+display: inline-block;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    border-radius: 40px;
+    background: #F5EEFF;
+    color: #6E3AFF;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.portfolio-title-row{
+
+    display:flex;
+    align-items:center;
+    gap:14px;
+
+}
+
+.portfolio-title-row h2{
+
+    font-size:38px;
+    font-weight:800;
+    color:#1A1A1A;
+    line-height:1.2;
+    margin:0;
+}
+
+.portfolio-line{
+
+    display:inline-block;
+
+    width: 60px;
+    height: 4px;
+    background: #6E3AFF;
+    border-radius: 20px;
+
+    position:relative;
+    top:2px;
+
+    flex-shrink:0;
+}
+
+/* ==========================================================
+                        FILTERS
+========================================================== */
+
+.portfolio-filters{
+
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.filter-btn{
+
+    padding:10px 20px;
+
+    border-radius:30px;
+    border:1px solid #ffffff;
+    background:transparent;
+
+    font-size:14px;
+    font-weight:600;
+    color:#444;
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+    cursor:pointer;
+
+    white-space:nowrap;
+
+    transition:.25s;
+}
+
+.filter-btn:hover{
+
+    border-color:#6E3AFF;
+    color:#6E3AFF;
+}
+
+.filter-btn.active{
+
+    background:#6E3AFF;
+    border-color:#6E3AFF;
+    color:#fff;
+
+   
+}
+
+/* ==========================================================
+                        GRID
+========================================================== */
+
+.portfolio-grid{
+
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:24px;
+
+    margin-bottom:44px;
+}
+
+.project2-card{
+
+   
+
+    border-radius:20px;
+    border:1px solid #F0EDF7;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+    transition:.3s;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.project2-card:hover{
+
+    transform: translateY(-5px);
+    border-color: #6E3AFF;
+    box-shadow: 0 15px 35px rgba(110, 58, 255, .15);
+
+}
+
+.project2-image{
+
+    position:relative;
+
+    width:100%;
+    aspect-ratio: 4 / 3;
+
+    overflow:hidden;
+
+    background:linear-gradient(135deg,#6E3AFF,#B79CFF);
+}
+
+.project2-image img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.4s;
+}
+
+.project2-card:hover .project2-image img{
+
+    transform:scale(1.06);
+}
+
+.project-placeholder{
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:20px;
+
+    text-align:center;
+}
+
+.project-placeholder h3{
+
+    color:#fff;
+    font-size:18px;
+    font-weight:700;
+
+    opacity:.9;
+}
+
+.project-content{
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+
+    padding:18px 20px;
+}
+
+.project-content h3{
+
+    font-size:17px;
+    font-weight:700;
+    color:#1A1A1A;
+
+    margin-bottom:4px;
+}
+
+.project-content p{
+
+    font-size:13px;
+    color:#888;
+}
+
+.project-arrow{
+
+    flex-shrink:0;
+
+    width:38px;
+    height:38px;
+
+    border-radius:50%;
+    border:1px solid #E5E0F0;
+    background:#fff;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:16px;
+    color:#6E3AFF;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.project-arrow:hover:not(:disabled){
+
+    background:#6E3AFF;
+
+    color:#fff;
+
+    border-color:#6E3AFF;
+
+    transform:rotate(45deg);
+}
+
+.project-arrow:disabled{
+
+    cursor:not-allowed;
+    opacity:.4;
+}
+
+/* ==========================================================
+                    VIEW ALL BUTTON
+========================================================== */
+
+.portfolio-view{
+
+    display:flex;
+    justify-content:center;
+
+    margin-bottom:50px;
+}
+
+.portfolio-view .primary-btn{
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:14px 30px;
+
+    border-radius:16px;
+
+    color: #fff;
+    background: linear-gradient(90deg, #8B4DFF, #6E3AFF, #4B168F);
+    box-shadow: 0 10px 25px rgba(110, 58, 255, .30);
+
+   
+    
+
+    font-size:15px;
+    font-weight:600;
+   
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+
+
+/* ==========================================================
+                        STATS BAR
+========================================================== */
+
+.portfolio-stats{
+
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+
+    background:#15131F;
+
+    border-radius:24px;
+
+    padding:32px 40px;
+}
+
+.portfolio-stat{
+
+    display:flex;
+    align-items:center;
+    gap:16px;
+
+    padding:0 10px;
+
+    border-right:1px solid rgba(255,255,255,.08);
+}
+
+.portfolio-stat:last-child{
+
+    border-right:none;
+}
+
+.stat-icon{
+
+    flex-shrink:0;
+
+    width:48px;
+    height:48px;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:20px;
+}
+
+.portfolio-stat:nth-child(1) .stat-icon{
+    background:rgba(255,138,178,.15);
+    color:#FF8AB2;
+}
+
+.portfolio-stat:nth-child(2) .stat-icon{
+    background:rgba(255,177,84,.15);
+    color:#FFB154;
+}
+
+.portfolio-stat:nth-child(3) .stat-icon{
+    background:rgba(180,150,255,.15);
+    color:#B496FF;
+}
+
+.portfolio-stat:nth-child(4) .stat-icon{
+    background:rgba(255,120,150,.15);
+    color:#FF7896;
+}
+
+.portfolio-stat h3{
+
+    font-size:24px;
+    font-weight:800;
+    color:#fff;
+
+    margin-bottom:2px;
+}
+
+.portfolio-stat p{
+
+    font-size:13px;
+    color:#B7B3C4;
+}
+
+/* ==========================================================
+                        RESPONSIVE
+========================================================== */
+
+@media (max-width:1200px){
+
+    .portfolio-container{
+        width:94%;
+    }
+
+    .portfolio-grid{
+        gap:20px;
+    }
+
+    .portfolio-title-row h2{
+        font-size:34px;
+    }
+}
+
+@media (max-width:992px){
+
+    .portfolio{
+        padding:80px 0;
+    }
+
+    .portfolio-grid{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+    .portfolio-header{
+        align-items:flex-start;
+    }
+
+    .portfolio-stats{
+        grid-template-columns:repeat(2, 1fr);
+        gap:24px 0;
+        border-radius:20px;
+        padding:28px;
+    }
+
+    .portfolio-stat{
+        border-right:none;
+    }
+
+    .portfolio-stat:nth-child(odd){
+        border-right:1px solid rgba(255,255,255,.08);
+    }
+
+    .portfolio-stat:nth-child(1),
+    .portfolio-stat:nth-child(2){
+        padding-bottom:20px;
+        border-bottom:1px solid rgba(255,255,255,.08);
+    }
+}
+
+@media (max-width:768px){
+
+    .portfolio-title-row h2{
+        font-size:28px;
+    }
+
+    .portfolio-filters{
+        width:100%;
+
+        overflow-x:auto;
+
+        padding-bottom:4px;
+
+        flex-wrap:nowrap;
+    }
+
+    .portfolio-filters::-webkit-scrollbar{
+        display:none;
+    }
+
+    .filter-btn{
+        padding:9px 16px;
+        font-size:13px;
+    }
+}
+
+@media (max-width:576px){
+
+    .portfolio{
+        padding:60px 0;
+    }
+
+    .portfolio-container{
+        width:90%;
+    }
+
+    .portfolio-grid{
+        grid-template-columns:1fr;
+        gap:18px;
+    }
+
+    .portfolio-title-row h2{
+        font-size:24px;
+    }
+
+    .portfolio-line{
+        width:50px;
+    }
+
+    .portfolio-stats{
+        grid-template-columns:1fr 1fr;
+        padding:22px 18px;
+        gap:20px 0;
+    }
+
+    .stat-icon{
+        width:40px;
+        height:40px;
+        font-size:17px;
+    }
+
+    .portfolio-stat h3{
+        font-size:19px;
+    }
+
+    .portfolio-stat p{
+        font-size:11px;
+    }
+}
+
+@media (max-width:420px){
+
+    .portfolio-header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .portfolio-stats{
+        grid-template-columns:1fr;
+        gap:0;
+    }
+
+    .portfolio-stat{
+        padding:16px 0;
+        border-right:none !important;
+        border-bottom:1px solid rgba(255,255,255,.08);
+    }
+
+    .portfolio-stat:last-child{
+        border-bottom:none;
+    }
+}
