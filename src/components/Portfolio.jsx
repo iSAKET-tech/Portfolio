@@ -42,6 +42,14 @@ function Portfolio() {
       image: "",
       live: "",
     },
+    {
+      id: 5,
+      title: "Portfolio Website",
+      subtitle: "Personal Portfolio",
+      category: "Others",
+      image: "",
+      live: "",
+    },
   ];
 
   const filters = [
@@ -106,8 +114,10 @@ function Portfolio() {
             </span>
 
             <div className="portfolio-title-row">
-              <h2>Some Of My Recent Work</h2>
-              <span className="portfolio-line"></span>
+              <h2>Some Of My Recent Work
+                <span className="portfolio-line"></span>
+              </h2>
+              
             </div>
 
           </div>
