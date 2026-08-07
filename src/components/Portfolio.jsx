@@ -115,9 +115,9 @@ function Portfolio() {
 
             <div className="portfolio-title-row">
               <h2>Some Of My Recent Work
-                <span className="portfolio-line"></span>
+                
               </h2>
-              
+              <span className="portfolio-line"></span>
             </div>
 
           </div>
