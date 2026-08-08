@@ -44,16 +44,16 @@ const pricingPlans = [
 ];
 
  function Pricing() {
+
   const handlePlanClick = (plan) => {
-    const contact = document.getElementById("contact");
 
-    if (contact) {
-      contact.scrollIntoView({
-        behavior: "smooth",
-      });
-    }
+    const message = `Hi Saket, I'm interested in the ${plan.title} plan (${plan.price}). Can we discuss the details?`;
 
-    console.log("Selected Plan:", plan);
+    const whatsappUrl = `https://wa.me/918210331807?text=${encodeURIComponent(
+      message
+    )}`;
+
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -107,9 +107,7 @@ const pricingPlans = [
                 className={`pricing-btn ${
                   plan.featured ? "featured-btn" : ""
                 }`}
-                onClick={() =>
-                  handlePlanClick(plan.title)
-                }
+                onClick={() => handlePlanClick(plan)}
               >
                 Get Started
 

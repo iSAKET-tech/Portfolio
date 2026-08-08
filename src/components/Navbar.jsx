@@ -31,7 +31,14 @@ function Navbar() {
         </nav>
 
         {/* Button */}
-        <a href="#contact" className="talk-btn">
+        <a
+          href={`https://wa.me/+917250696959?text=${encodeURIComponent(
+            "Hi Saket, I visited your portfolio and I'd like to talk about a project."
+          )}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="talk-btn"
+        >
           Let's Talk
           <FaArrowRight />
         </a>

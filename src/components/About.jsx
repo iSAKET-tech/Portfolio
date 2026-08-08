@@ -1,6 +1,7 @@
 import "../Components.css";
 import my_img from "../assets/i.png";
 import signature from "../assets/signature.png"
+import resume from "../assets/saket-3.pdf"
 
 import {
   FiBriefcase,
@@ -133,7 +134,8 @@ function About() {
           </div>
 
           <a
-            href="/resume.pdf"
+            href={resume}
+            download="Saket_Resume.pdf"
             className="primary-btn"
           >
 
