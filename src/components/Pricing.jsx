@@ -49,7 +49,7 @@ const pricingPlans = [
 
     const message = `Hi Saket, I'm interested in the ${plan.title} plan (${plan.price}). Can we discuss the details?`;
 
-    const whatsappUrl = `https://wa.me/918210331807?text=${encodeURIComponent(
+    const whatsappUrl = `https://wa.me/917250696959?text=${encodeURIComponent(
       message
     )}`;
 
