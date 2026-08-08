@@ -6,7 +6,7 @@ import About from "./components/About";
 import Services from "./components/Services";
 import Pricing from "./components/Pricing";
 import Reviews from "./components/Reviews";
-import Contact from "./components/Contact";
+
 import Footer from "./components/Footer";
 import Portfolio from "./components/Portfolio";
 
@@ -23,7 +23,7 @@ function App() {
     <Portfolio/>
     <Pricing/>
     <Reviews/>
-    <Contact/>
+  
     <Footer/>
   
     </>
