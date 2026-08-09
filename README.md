@@ -8,7 +8,7 @@
 
 ## 👋 About
 
-Hi, I'm **Saket**, a Computer Science & Data Analytics student interested in **Web Development, Data Analytics, and Machine Learning**.
+Hi, I'm **Saket**, a Computer Science & Data Analytics student interested in **Web Development, Data Analytics, and Data Science**.
 
 I built this portfolio to showcase the things I'm learning and building while continuously improving my development and problem-solving skills.
 
@@ -40,7 +40,7 @@ The website focuses on a clean, modern interface with interactive sections, resp
 ### Frontend
 
 - **React.js**
-- **JavaScript (ES6+)**
+- **JavaScript**
 - **HTML5**
 - **CSS3**
 
