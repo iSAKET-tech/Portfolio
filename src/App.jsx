@@ -6,7 +6,6 @@ import About from "./components/About";
 import Services from "./components/Services";
 import Pricing from "./components/Pricing";
 import Reviews from "./components/Reviews";
-
 import Footer from "./components/Footer";
 import Portfolio from "./components/Portfolio";
 
