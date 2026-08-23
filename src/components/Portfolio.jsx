@@ -7,6 +7,8 @@ import {
   FiAward,
   FiHeart,
 } from "react-icons/fi";
+import fitforge from "../assets/FitForge.png"
+
 
 function Portfolio() {
   const projects = [
@@ -20,11 +22,11 @@ function Portfolio() {
     },
     {
       id: 2,
-      title: "Landing Page",
+      title: "FitForge",
       subtitle: "Fitness Landing Page",
       category: "Landing Pages",
-      image: "",
-      live: "",
+      image: fitforge,
+      live: "https://fit-forge-kappa-three.vercel.app/",
     },
     {
       id: 3,
